@@ -5,6 +5,11 @@ This Can be used for Cool things like scripts, Autofarms, And any gui hubs that 
 - You can place As many toggles as you wants
 - many Features
 
+Here is the loadstring
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/voidensorincglguy-a11y/Iron-Gui/refs/heads/main/main.luau"))()
+```
+
 And the functions Are
 ## IronGui.new
 ```lua
