@@ -253,7 +253,7 @@ Tabs.CreateToggle = function(NewTab, Args: {Name: string, callback: (...any) -> 
     Button.MouseButton1Click:Connect(OnClick)
 end
 
-Tabs.CreateTextBox = function(NewTab, Args: {Name: string, callback: (...any) -> (...any)})
+Tabs.CreateTextBox = function(NewTab, Args: {Name: string, Text: string, PlaceholderText: string, callback: (...any) -> (...any)})
     local Structure = Instance.new("Frame", NewTab.Tab)
     Structure.Size = UDim2.new(1, 0, 0.1, 0)
     Structure.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
@@ -264,13 +264,14 @@ Tabs.CreateTextBox = function(NewTab, Args: {Name: string, callback: (...any) ->
     USS.Color = Color3.fromRGB(20, 20, 20)
 
     local TextBox = Instance.new("TextBox", Structure)
-    TextBox.Text = "1.5"
-    TextBox.PlaceholderText = "Second's"
+    TextBox.Text = Args.Text
+    TextBox.PlaceholderText = Args.PlaceholderText
     TextBox.TextColor3 = Color3.new(1, 1, 1)
     TextBox.Font = Enum.Font.Code
     TextBox.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
-    TextBox.Size = UDim2.new(0.1, 0, 0.8, 0)
-    TextBox.Position = UDim2.new(0.891, 0, 0.100000001, 0)
+    TextBox.TextSize = 12
+    TextBox.Size = UDim2.new(0.2, 0, 0.8, 0)
+    TextBox.Position = UDim2.new(0.791, 0, 0.100000001, 0)
 
     local UCTB = Instance.new("UICorner", TextBox)
 
