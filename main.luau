@@ -245,7 +245,7 @@ Tabs.CreateToggle = function(NewTab, Args: {Name: string, callback: (...any) -> 
         local tween = not State and TweenService:Create(Frame, tweeninfo, {Position = UDim2.new(0, 0, 0, 0)}) or TweenService:Create(Frame, tweeninfo, {Position = UDim2.new(0.6, 0, 0, 0)})
         local tween2 = not State and TweenService:Create(Button, tweeninfo, {BackgroundColor3 = Color3.fromRGB(100, 140, 255)}) or TweenService:Create(Button, tweeninfo, {BackgroundColor3 = Color3.fromRGB(0,0,0)})
         State = not State
-        Args.callback(State)
+        task.spawn(Args.callback, State)
         tween:Play()
         tween2:Play()
     end
